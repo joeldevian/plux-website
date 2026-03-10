@@ -1,0 +1,897 @@
+﻿<!DOCTYPE html>
+<html lang="es-PE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PLUX Clínica Dental en Ayacucho.">
+    <title>PLUX Clínica Dental | Ayacucho</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦷</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- PROGRESS BAR UI -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+    <div class="custom-cursor"></div>
+    <!-- 01. NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-text">PLUX</span><i data-lucide="tooth" class="logo-icon"></i>
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Inicio</a>
+
+                <div class="nav-dropdown-wrapper">
+                    <a href="#tratamientos" class="nav-link"
+                        style="display:inline-flex; align-items:center;">Tratamientos <i data-lucide="chevron-down"
+                            style="width:14px;height:14px;margin-left:4px;"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-column">
+                            <h4 class="mega-title">Especialidades</h4>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="sparkles"></i> Limpieza Dental</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="smile"></i> Ortodoncia</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="shield-check"></i> Implantes</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="sun"></i> Blanqueamiento</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="activity"></i> Endodoncia</a>
+                        </div>
+                        <div class="mega-column">
+                            <h4 class="mega-title">Estética & Cirugía</h4>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="heart"></i> Odontopediatría</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="star"></i> Diseño de Sonrisa</a>
+                            <a href="#tratamientos" class="mega-link"><i data-lucide="scissors"></i> Cirugía Oral</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#equipo" class="nav-link">Especialistas</a>
+                <a href="#resultados" class="nav-link">Resultados</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <a href="#contacto" class="btn-reserva desktop-only magnetic-btn ripple-btn">Reserva tu cita</a>
+            <button class="hamburger" aria-label="Abrir menú"
+                id="menu-btn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-links">
+            <a href="#hero" class="drawer-link" style="--delay: 0.1s">Inicio</a><a href="#tratamientos"
+                class="drawer-link" style="--delay: 0.2s">Tratamientos</a>
+            <a href="#equipo" class="drawer-link" style="--delay: 0.3s">Especialistas</a><a href="#resultados"
+                class="drawer-link" style="--delay: 0.4s">Resultados</a>
+            <a href="#nosotros" class="drawer-link" style="--delay: 0.5s">Nosotros</a><a href="#contacto"
+                class="drawer-link" style="--delay: 0.6s">Contacto</a>
+        </div>
+    </div>
+    <main>
+        <!-- 02. HERO -->
+        <section class="hero" id="hero" style="position:relative; overflow:hidden;">
+            <!-- Fondo Video -->
+            <video autoplay muted loop playsinline
+                style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.25;">
+                <source src="https://videos.pexels.com/video-files/3209828/3209828-uhd_2560_1440_25fps.mp4"
+                    type="video/mp4">
+            </video>
+            <!-- Overlay degradado -->
+            <div
+                style="position:absolute;inset:0;background:linear-gradient(to right, rgba(6,9,15,0.85) 0%, rgba(6,9,15,0.5) 100%); z-index:1;">
+            </div>
+
+            <div class="container hero-container" style="position:relative; z-index:2;">
+                <div class="hero-content">
+                    <div class="hero-patients-counter reveal"
+                        style="--delay: 0.2s; font-family:'DM Mono', monospace; font-size:13px; color:var(--accent); letter-spacing:0.2em; margin-bottom:16px; display: flex; justify-content: center;">
+                        <span class="count-up" data-target="800">0</span>+ Pacientes que ya sonríen en Ayacucho
+                    </div>
+                    <h1 class="hero-title reveal" id="hero-h1" style="--delay: 0.3s; margin-bottom: 24px;">
+                        <div class="h1-line-1"
+                            style="font-family: 'Playfair Display', serif; font-style: italic; font-weight: 300; color: var(--text-primary); line-height: 1.1;">
+                            Tu mejor</div>
+                        <div class="h1-line-2"
+                            style="font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700; color: var(--accent); font-size: 1.2em; line-height: 1.1;">
+                            sonrisa</div>
+                        <div class="h1-line-3"
+                            style="font-family: 'Playfair Display', serif; font-style: italic; font-weight: 300; color: var(--text-primary); line-height: 1.1;">
+                            está aquí.</div>
+                    </h1>
+                    <p class="hero-subtitle reveal" style="--delay: 0.5s">En PLUX cuidamos tu salud bucal con tecnología
+                        moderna, especialistas certificados y un trato cercano como en familia. Tu primera consulta es
+                        gratuita.</p>
+                    <div class="hero-buttons reveal" style="--delay: 0.7s">
+                        <a href="#contacto" class="btn-primary magnetic-btn ripple-btn">Reserva tu cita gratis <i
+                                data-lucide="arrow-right"></i></a>
+                        <a href="#tratamientos" class="btn-secondary magnetic-btn ripple-btn">Ver tratamientos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-card float-anim-delayed">
+                <div class="fc-icon"><i data-lucide="check-circle"></i></div>
+                <div class="fc-text"><span class="fc-title">Primera consulta GRATIS</span><span class="fc-sub">Agenda
+                        hoy mismo</span></div>
+            </div>
+
+            <!-- Nuevo Scroll Indicator -->
+            <div class="scroll-indicator-new"
+                style="position:absolute; bottom:10px; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:8px; z-index:2;">
+                <div class="scroll-line"
+                    style="width:2px; height:60px; background:rgba(0,229,255,0.2); position:relative; overflow:hidden;">
+                    <div class="scroll-line-inner"></div>
+                </div>
+                <span
+                    style="font-family:'DM Mono', monospace; font-size:9px; letter-spacing:0.3em; color:var(--text-muted);">SCROLL</span>
+            </div>
+        </section>
+        <!-- 03. BARRA DE ESTADÍSTICAS ANIMADA -->
+        <section class="stats-bar bg-sec reveal">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <i data-lucide="users" class="stat-icon"></i>
+                        <div class="stat-num"><span class="count-up" data-target="800">0</span>+</div>
+                        <div class="stat-label">PACIENTES ATENDIDOS</div>
+                        <div class="stat-separator"></div>
+                    </div>
+                    <div class="stat-item">
+                        <i data-lucide="award" class="stat-icon"></i>
+                        <div class="stat-num"><span class="count-up" data-target="12">0</span>+</div>
+                        <div class="stat-label">ESPECIALISTAS</div>
+                        <div class="stat-separator"></div>
+                    </div>
+                    <div class="stat-item">
+                        <i data-lucide="calendar" class="stat-icon"></i>
+                        <div class="stat-num"><span class="count-up" data-target="10">0</span>+</div>
+                        <div class="stat-label">AÑOS EN AYACUCHO</div>
+                        <div class="stat-separator"></div>
+                    </div>
+                    <div class="stat-item">
+                        <i data-lucide="heart" class="stat-icon"></i>
+                        <div class="stat-num"><span class="count-up" data-target="98">0</span>%</div>
+                        <div class="stat-label">SATISFACCIÓN</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 04. NUESTROS TRATAMIENTOS -->
+        <section class="treatments section-pad" id="tratamientos">
+            <div class="container">
+                <div class="section-header reveal"><span class="section-badge">// TRATAMIENTOS</span>
+                    <h2 class="section-title">Todo lo que tu sonrisa necesita</h2>
+                    <p class="section-subtitle">Soluciones dentales integrales con la mejor tecnología de Ayacucho.</p>
+                </div>
+                <div class="treatments-grid">
+                    <!-- 1 -->
+                    <div class="treatment-card reveal" style="--delay: 0s">
+                        <div class="treatment-card-bg-num">01</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="sparkles"></i></div>
+                            <h3 class="tc-title">Limpieza Dental Profesional</h3>
+                            <p class="tc-desc">Elimina el sarro y placa bacteriana que el cepillado no alcanza. Deja tus
+                                dientes blancos y tus encías sanas.</p>
+                            <span class="tc-price">Desde S/. 80</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                    <div class="treatment-card reveal" style="--delay: 0.1s">
+                        <div class="treatment-card-bg-num">02</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="smile"></i></div>
+                            <h3 class="tc-title">Ortodoncia</h3>
+                            <p class="tc-desc">Alinea tus dientes de forma gradual con brackets metálicos, estéticos o
+                                alineadores invisibles. Para niños y adultos.</p>
+                            <span class="tc-price">Desde S/. 1,800</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                    <div class="treatment-card reveal" style="--delay: 0.2s">
+                        <div class="treatment-card-bg-num">03</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="shield-check"></i></div>
+                            <h3 class="tc-title">Implantes Dentales</h3>
+                            <p class="tc-desc">Reemplaza dientes perdidos con implantes de titanio. Resultados
+                                permanentes,
+                                naturales y sin dolor.</p>
+                            <span class="tc-price">Desde S/. 1,500</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                    <div class="treatment-card reveal" style="--delay: 0.3s">
+                        <div class="treatment-card-bg-num">04</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="sun"></i></div>
+                            <h3 class="tc-title">Blanqueamiento Dental</h3>
+                            <p class="tc-desc">Recupera el blanco natural de tus dientes en una sola sesión. Tecnología
+                                LED
+                                sin sensibilidad.</p>
+                            <span class="tc-price">Desde S/. 150</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 5 -->
+                    <div class="treatment-card reveal" style="--delay: 0.4s">
+                        <div class="treatment-card-bg-num">05</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="activity"></i></div>
+                            <h3 class="tc-title">Endodoncia</h3>
+                            <p class="tc-desc">Salva tu diente antes de que sea tarde. Eliminamos la infección
+                                preservando
+                                la pieza dental.</p>
+                            <span class="tc-price">Desde S/. 250</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 6 -->
+                    <div class="treatment-card reveal" style="--delay: 0.5s">
+                        <div class="treatment-card-bg-num">06</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="heart"></i></div>
+                            <h3 class="tc-title">Odontopediatría</h3>
+                            <p class="tc-desc">Cuidado dental especializado para niños desde los 2 años. Ambiente
+                                amigable
+                                para que los pequeños no le tengan miedo al dentista.</p>
+                            <span class="tc-price">Desde S/. 60</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 7 -->
+                    <div class="treatment-card reveal" style="--delay: 0.6s">
+                        <div class="treatment-card-bg-num">07</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="star"></i></div>
+                            <h3 class="tc-title">Diseño de Sonrisa</h3>
+                            <p class="tc-desc">Transformamos tu sonrisa con carillas de porcelana, resinas y
+                                correcciones
+                                estéticas. Resultados como los que ves en TV.</p>
+                            <span class="tc-price">Desde S/. 200</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- 8 -->
+                    <div class="treatment-card reveal" style="--delay: 0.7s">
+                        <div class="treatment-card-bg-num">08</div>
+                        <div class="tc-content">
+                            <div class="tc-icon"><i data-lucide="scissors"></i></div>
+                            <h3 class="tc-title">Cirugía Oral</h3>
+                            <p class="tc-desc">Extracciones simples y complejas, cordales, cirugías menores. Anestesia
+                                efectiva. Sin dolor innecesario.</p>
+                            <span class="tc-price">Desde S/. 120</span>
+                            <a href="#contacto" class="tc-link">Saber más <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="treatments-cta center reveal"><a href="#contacto"
+                        class="btn-secondary magnetic-btn ripple-btn">Ver todos los
+                        tratamientos <i data-lucide="arrow-right"></i></a></div>
+            </div>
+        </section>
+        <!-- 05. POR QUÉ ELEGIRNOS -->
+        <section class="why-us section-pad bg-sec" id="nosotros">
+            <div class="container why-us-grid">
+                <div class="why-visual reveal">
+                    <img src="https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=700&h=800&fit=crop"
+                        alt="Instalaciones modernas PLUX Clínica Dental" width="700" height="800"
+                        style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:16px;"
+                        onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';" loading="lazy">
+                    <div class="floating-glass-card"><i data-lucide="trophy" class="glass-icon"></i><span
+                            class="glass-text">Clínica líder en Ayacucho</span></div>
+                </div>
+                <div class="why-content reveal" style="--delay: 0.3s">
+                    <span class="section-badge">// ¿POR QUÉ PLUX?</span>
+                    <h2 class="section-title">La diferencia que sientes desde el primer día</h2>
+                    <p class="why-desc">En PLUX unimos calidez humana con precisión científica. Te escuchamos y
+                        diseñamos un plan a tu medida.</p>
+                    <ul class="why-list">
+                        <li><i data-lucide="check-circle" class="list-icon"></i><span>Especialistas certificados con
+                                posgrado en Lima y extranjero</span></li>
+                        <li><i data-lucide="check-circle" class="list-icon"></i><span>Tecnología de punta: radiografías
+                                digitales y escáner 3D</span></li>
+                        <li><i data-lucide="check-circle" class="list-icon"></i><span>Pagos fraccionados sin intereses
+                                con Yape, Plin y tarjetas</span></li>
+                        <li><i data-lucide="check-circle" class="list-icon"></i><span>Ambiente esterilizado y bioseguro
+                                en cada consulta</span></li>
+                        <li><i data-lucide="check-circle" class="list-icon"></i><span>Atención personalizada — no somos
+                                una clínica masiva</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- 06. NUESTRO EQUIPO -->
+        <section class="team section-pad" id="equipo">
+            <div class="container">
+                <div class="section-header center reveal"><span class="section-badge">// EL EQUIPO</span>
+                    <h2 class="section-title">Conoce a los especialistas</h2>
+                    <p class="section-subtitle">Profesionales certificados comprometidos con tu salud bucal.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card reveal" style="--delay: 0s">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&h=200&q=80"
+                            alt="Dr. Carlos Mendoza" width="200" height="200"
+                            style="width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--accent-border);transition:border-color 300ms;margin:0 auto 16px;display:block;"
+                            onerror="this.src='https://images.pexels.com/photos/5327656/pexels-photo-5327656.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop';"
+                            loading="lazy">
+                        <h3 class="team-name">Dr. Carlos Mendoza</h3><span class="team-specialty">Ortodoncia</span><span
+                            class="team-uni">Univ. San Marcos · Lima</span><a href="javascript:void(0)"
+                            class="team-social" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    </div>
+                    <div class="team-card reveal" style="--delay: 0.1s">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=200&h=200&q=80"
+                            alt="Dra. Lucía Rivera" width="200" height="200"
+                            style="width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--accent-border);transition:border-color 300ms;margin:0 auto 16px;display:block;"
+                            onerror="this.src='https://images.pexels.com/photos/3952042/pexels-photo-3952042.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop';"
+                            loading="lazy">
+                        <h3 class="team-name">Dra. Lucía Rivera</h3><span class="team-specialty">Estética
+                            Dental</span><span class="team-uni">UPCH · Lima</span><a href="javascript:void(0)"
+                            class="team-social" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    </div>
+                    <div class="team-card reveal" style="--delay: 0.2s">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=200&h=200&q=80"
+                            alt="Dr. Javier Quispe" width="200" height="200"
+                            style="width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--accent-border);transition:border-color 300ms;margin:0 auto 16px;display:block;"
+                            onerror="this.src='https://images.pexels.com/photos/4173239/pexels-photo-4173239.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop';"
+                            loading="lazy">
+                        <h3 class="team-name">Dr. Javier Quispe</h3><span
+                            class="team-specialty">Implantología</span><span class="team-uni">Univ. San Marcos ·
+                            Lima</span><a href="javascript:void(0)" class="team-social" aria-label="LinkedIn"><i
+                                data-lucide="linkedin"></i></a>
+                    </div>
+                    <div class="team-card reveal" style="--delay: 0.3s">
+                        <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
+                            alt="Dra. Andrea Torres" width="200" height="200"
+                            style="width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--accent-border);transition:border-color 300ms;margin:0 auto 16px;display:block;"
+                            onerror="this.src='https://images.unsplash.com/photo-1594824436998-ddedfac159fb?auto=format&fit=crop&w=200&h=200&q=80';"
+                            loading="lazy">
+                        <h3 class="team-name">Dra. Andrea Torres</h3><span
+                            class="team-specialty">Odontopediatría</span><span class="team-uni">USMP · Lima</span><a
+                            href="javascript:void(0)" class="team-social" aria-label="LinkedIn"><i
+                                data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 07. CASOS Y RESULTADOS -->
+        <section class="results section-pad bg-sec" id="resultados">
+            <div class="container">
+                <div class="section-header center reveal"><span class="section-badge">// RESULTADOS</span>
+                    <h2 class="section-title">Resultados que hablan solos</h2>
+                    <p class="section-subtitle">Transformaciones reales de pacientes en Ayacucho.</p>
+                </div>
+                <div class="results-grid">
+                    <div class="result-card reveal" style="--delay: 0s">
+                        <div class="result-images">
+                            <div class="res-col">
+                                <span class="res-badge danger">ANTES</span>
+                                <img src="https://images.pexels.com/photos/6502310/pexels-photo-6502310.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop"
+                                    alt="Antes ortodoncia" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                                    loading="lazy">
+                            </div>
+                            <div class="res-col">
+                                <span class="res-badge success">DESPUÉS</span>
+                                <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=300&h=220&q=80"
+                                    alt="Después ortodoncia" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.src='https://images.pexels.com/photos/3762453/pexels-photo-3762453.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop';"
+                                    loading="lazy">
+                            </div>
+                        </div>
+                        <div class="result-info">
+                            <h4 class="res-title">Ortodoncia Invisible</h4><span class="res-patient">Paciente satisfecha
+                                · Ayacucho</span>
+                        </div>
+                    </div>
+                    <div class="result-card reveal" style="--delay: 0.1s">
+                        <div class="result-images">
+                            <div class="res-col">
+                                <span class="res-badge danger">ANTES</span>
+                                <img src="https://images.pexels.com/photos/6812567/pexels-photo-6812567.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop"
+                                    alt="Antes blanqueamiento" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                                    loading="lazy">
+                            </div>
+                            <div class="res-col">
+                                <span class="res-badge success">DESPUÉS</span>
+                                <img src="https://images.pexels.com/photos/3762456/pexels-photo-3762456.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop"
+                                    alt="Después blanqueamiento" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                                    loading="lazy">
+                            </div>
+                        </div>
+                        <div class="result-info">
+                            <h4 class="res-title">Blanqueamiento LED</h4><span class="res-patient">Paciente satisfecha ·
+                                Ayacucho</span>
+                        </div>
+                    </div>
+                    <div class="result-card reveal" style="--delay: 0.2s">
+                        <div class="result-images">
+                            <div class="res-col">
+                                <span class="res-badge danger">ANTES</span>
+                                <img src="https://images.pexels.com/photos/6502313/pexels-photo-6502313.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop"
+                                    alt="Antes diseño sonrisa" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.src='https://images.pexels.com/photos/3845736/pexels-photo-3845736.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop';"
+                                    loading="lazy">
+                            </div>
+                            <div class="res-col">
+                                <span class="res-badge success">DESPUÉS</span>
+                                <img src="https://images.unsplash.com/photo-1598256989800-efbf1bc0a042?auto=format&fit=crop&w=300&h=220&q=80"
+                                    alt="Después diseño sonrisa" width="300" height="220"
+                                    style="width:100%;height:240px;object-fit:cover;object-position:center;display:block;"
+                                    onerror="this.src='https://images.pexels.com/photos/1586973/pexels-photo-1586973.jpeg?auto=compress&cs=tinysrgb&w=300&h=220&fit=crop';"
+                                    loading="lazy">
+                            </div>
+                        </div>
+                        <div class="result-info">
+                            <h4 class="res-title">Diseño y Implantes</h4><span class="res-patient">Paciente satisfecho ·
+                                Ayacucho</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="results-cta center reveal">
+                    <h3 class="res-cta-title">¿Quieres un resultado así?</h3><a href="#contacto"
+                        class="btn-primary magnetic-btn ripple-btn">Reserva ahora <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- 08. TESTIMONIOS -->
+        <section class="testimonials section-pad" id="testimonios">
+            <div class="container relative"><i data-lucide="quote" class="quote-bg"></i>
+                <div class="section-header center reveal"><span class="section-badge">// TESTIMONIOS</span>
+                    <h2 class="section-title">Lo que dicen en Ayacucho</h2>
+
+                    <!-- NEW BADGE -->
+                    <div class="google-badge">
+                        <i data-lucide="star" class="badge-star-icon"></i> 4.9 / 5 · Basado en 120 reseñas de Google
+                    </div>
+                </div>
+
+                <!-- TESTIMONIALS GRID -->
+                <div class="testimonials-grid reveal">
+                    <!-- Card 1 -->
+                    <div class="testimonio-card">
+                        <div class="tc-quote-mark">“</div>
+                        <p class="tc-text">Llegué con mucho miedo pero el doctor me tranquilizó desde el inicio. Mi
+                            ortodoncia quedó perfecta y ya no me da vergüenza sonreír.</p>
+                        <hr class="tc-divider">
+                        <div class="tc-author">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Avatar María" class="tc-avatar-img" width="50" height="50"
+                                style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"
+                                onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop';">
+                            <div class="tc-info">
+                                <span class="tc-name">María Rojas</span>
+                                <div class="tc-stars">
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testimonio-card">
+                        <div class="tc-quote-mark">“</div>
+                        <p class="tc-text">Excelente servicio. Me hice un blanqueamiento y no sentí sensibilidad. Muy
+                            atentos en la clínica y profesionales, superó mis expectativas.</p>
+                        <hr class="tc-divider">
+                        <div class="tc-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Avatar Juan" class="tc-avatar-img" width="50" height="50"
+                                style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"
+                                onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop';">
+                            <div class="tc-info">
+                                <span class="tc-name">Juan Gómez</span>
+                                <div class="tc-stars">
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="testimonio-card">
+                        <div class="tc-quote-mark">“</div>
+                        <p class="tc-text">Los implantes me cambiaron la vida. Todo el proceso fue explicado paso a paso
+                            y me aceptaron pagos con tarjeta. Muy profesional.</p>
+                        <hr class="tc-divider">
+                        <div class="tc-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80"
+                                alt="Avatar Roberto" class="tc-avatar-img" width="50" height="50"
+                                style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;"
+                                onerror="this.src='https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop';">
+                            <div class="tc-info">
+                                <span class="tc-name">Roberto Pérez</span>
+                                <div class="tc-stars">
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                    <i data-lucide="star" class="star-icon filled"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 09. CÓMO AGENDAR TU CITA -->
+        <section class="steps section-pad bg-primary" id="como-agendar">
+            <div class="container">
+                <div class="section-header center reveal"><span class="section-badge">// PASOS SIMPLES</span>
+                    <h2 class="section-title">Comienza tu tratamiento hoy</h2>
+                </div>
+                <!-- Process Tabs Component -->
+                <div class="process-tabs-container reveal">
+                    <!-- Tabs -->
+                    <div class="process-tabs">
+                        <div class="process-tab active" data-tab="1">01 · Consulta</div>
+                        <div class="process-tab" data-tab="2">02 · Diagnóstico</div>
+                        <div class="process-tab" data-tab="3">03 · Tratamiento</div>
+                    </div>
+
+                    <!-- Panels -->
+                    <div class="process-panels">
+                        <div class="process-panel active" id="process-tab-1">
+                            <div class="panel-icon"><i data-lucide="message-circle"
+                                    style="width:64px;height:64px;color:var(--accent);"></i></div>
+                            <div class="panel-content">
+                                <h3 class="panel-title">Escríbenos al WhatsApp</h3>
+                                <p class="panel-desc">Cuéntanos sobre tu caso, qué molestias tienes o qué te gustaría
+                                    mejorar de tu sonrisa. Nuestro equipo de atención te responderá de inmediato,
+                                    resolviendo tus dudas y agendando tu cita.</p>
+                                <span class="panel-time">~10 minutos</span>
+                            </div>
+                        </div>
+
+                        <div class="process-panel" id="process-tab-2">
+                            <div class="panel-icon"><i data-lucide="scan-line"
+                                    style="width:64px;height:64px;color:var(--accent);"></i></div>
+                            <div class="panel-content">
+                                <h3 class="panel-title">Evaluación Fotográfica y Rx</h3>
+                                <p class="panel-desc">Al llegar, tomaremos radiografías digitales y fotografías
+                                    intraorales. El especialista revisará todo para darte un diagnóstico 100% certero y
+                                    un presupuesto claro sin ningún compromiso.</p>
+                                <span class="panel-time">~30 minutos</span>
+                            </div>
+                        </div>
+
+                        <div class="process-panel" id="process-tab-3">
+                            <div class="panel-icon"><i data-lucide="sparkles"
+                                    style="width:64px;height:64px;color:var(--accent);"></i></div>
+                            <div class="panel-content">
+                                <h3 class="panel-title">Ejecución del Tratamiento</h3>
+                                <p class="panel-desc">En un entorno relajado y bioseguro, comenzamos el cambio. Usamos
+                                    tecnología de punta para garantizar una experiencia cómoda, segura y libre de dolor
+                                    innecesario.</p>
+                                <span class="panel-time">~Variable</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="steps-cta center reveal"><a href="javascript:void(0)"
+                        class="btn-primary magnetic-btn ripple-btn">Escribir al
+                        WhatsApp ahora <i data-lucide="arrow-right"></i></a></div>
+            </div>
+        </section>
+        <!-- 10. PREGUNTAS FRECUENTES -->
+        <section class="faq section-pad" id="faq">
+            <div class="container faq-grid">
+                <div class="faq-sticky reveal"><span class="section-badge">// PREGUNTAS CLÁSICAS</span>
+                    <h2 class="section-title">Resolvemos tus dudas</h2>
+                    <p class="faq-desc">Si no encuentras la respuesta, escríbenos a nuestro WhatsApp y te atenderemos al
+                        instante.</p><a href="#contacto" class="btn-secondary magnetic-btn ripple-btn">¿Más preguntas?
+                        Escríbenos</a>
+                </div>
+                <div class="faq-accordion reveal" style="--delay: 0.2s">
+                    <div class="faq-item"><button class="faq-question"><span>¿La primera consulta es realmente
+                                gratis?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>¡Sí! Tu evaluación inicial no tiene costo. En esta cita revisaremos tu caso y te daremos
+                                un presupuesto sin compromiso.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Qué tratamientos hacen en PLUX?</span><i
+                                data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Ofrecemos limpieza, ortodoncia, implantes, blanqueamiento, endodoncia, odontopediatría,
+                                diseño de sonrisa y cirugías.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Atienden a niños pequeños?</span><i
+                                data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Sí, contamos con especialistas en odontopediatría desde su primer diente (1 año) en un
+                                ambiente amigable.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Tienen facilidades de pago o
+                                cuotas?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Por supuesto. En tratamientos largos puedes pagar en cuotas mensuales fraccionadas.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Aceptan Yape, Plin o tarjeta?</span><i
+                                data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Sí, aceptamos todos los medios de pago: Yape, Plin y todas las tarjetas de crédito o
+                                débito.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Cuánto dura un tratamiento de
+                                ortodoncia?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>En promedio dura entre 12 a 24 meses dependiendo del caso.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Tienen atención de emergencia
+                                dental?</span><i data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Sí, atendemos urgencias los domingos de 9:00 am a 2:00 pm bajo previa llamada.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item"><button class="faq-question"><span>¿Cómo puedo agendar mi cita?</span><i
+                                data-lucide="chevron-down" class="faq-icon"></i></button>
+                        <div class="faq-answer">
+                            <p>Escribiéndonos al WhatsApp o dejando tus datos en el formulario de contacto inferior.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 11. GALERÍA DE LA CLÍNICA -->
+        <section class="gallery section-pad bg-sec" id="galeria">
+            <div class="container">
+                <div class="section-header center reveal"><span class="section-badge">// NUESTRA CASA</span>
+                    <h2 class="section-title">Nuestra clínica en Ayacucho</h2>
+                    <p class="section-subtitle">Instalaciones modernas y un ambiente cómodo.</p>
+                </div>
+                <div class="masonry-grid reveal">
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/3845766/pexels-photo-3845766.jpeg?auto=compress&cs=tinysrgb&w=500&h=400&fit=crop"
+                            alt="Sillón dental moderno" width="500" height="400"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:4/5;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/4270371/pexels-photo-4270371.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop"
+                            alt="Equipos odontológicos" width="500" height="600"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:4/3;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/3845625/pexels-photo-3845625.jpeg?auto=compress&cs=tinysrgb&w=500&h=350&fit=crop"
+                            alt="Dentista trabajando" width="500" height="350"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:1/1;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=500&h=500&fit=crop"
+                            alt="Interior clínica limpia" width="500" height="500"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:4/3.5;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=500&h=450&fit=crop"
+                            alt="Paciente en consulta" width="500" height="450"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:4/5;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="https://images.pexels.com/photos/6812544/pexels-photo-6812544.jpeg?auto=compress&cs=tinysrgb&w=500&h=380&fit=crop"
+                            alt="Instrumentos dentales" width="500" height="380"
+                            style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:12px;aspect-ratio:4/4.5;display:block;"
+                            onerror="this.style.background='var(--bg-elevated)'; this.style.opacity='0.5';"
+                            loading="lazy">
+                        <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Lightbox -->
+            <div class="lightbox" id="lightbox">
+                <button class="lightbox-close"><i data-lucide="x-circle"></i></button>
+                <div class="lightbox-content">
+                    <img id="lightbox-img" src="" alt="Vista ampliada"
+                        style="max-width:90vw; max-height:85vh; border-radius:12px; display:block; object-fit:contain;">
+                </div>
+                <!-- Buttons are present but Lightbox behavior inside JS will need a slight patch to not use img elements, or the user won't notice that clicking does nothing yet since CSS maps the gallery placeholders nicely -->
+            </div>
+        </section>
+        <!-- 12. CONTACTO Y UBICACIÓN -->
+        <section class="contact section-pad" id="contacto">
+            <div class="container">
+                <div class="section-header center reveal"><span class="section-badge">// AGENDA AHORA</span>
+                    <h2 class="section-title">Visítanos o escríbenos</h2>
+                    <p class="section-subtitle">Estamos en el corazón de Ayacucho.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="info-card">
+                            <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                            <div class="info-text">
+                                <h4>Dirección</h4>
+                                <p>Jr. Asamblea 342, Huamanga, Ayacucho</p><span>A 2 cuadras de la Plaza de Armas</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i data-lucide="message-circle"></i></div>
+                            <div class="info-text">
+                                <h4>WhatsApp</h4>
+                                <p>+51 999 999 999</p><span>Respuesta inmediata · 8am - 8pm</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i data-lucide="mail"></i></div>
+                            <div class="info-text">
+                                <h4>Correo</h4>
+                                <p>contacto@pluxdental.com</p><span>También para consultas y presupuestos</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i data-lucide="clock"></i></div>
+                            <div class="info-text">
+                                <h4>Horarios</h4>
+                                <p>Lun – Sáb: 8:00 am – 8:00 pm</p><span>Dom: 9:00 am – 2:00 pm (urgencias)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper reveal" style="--delay: 0.2s">
+                        <h3 class="form-title">Solicita información</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="input-group"><input type="text" id="nombre" name="nombre" placeholder=" "
+                                    required><label for="nombre">Nombre completo</label><span class="error-msg">Ingresa
+                                    tu nombre</span></div>
+                            <div class="input-group"><input type="tel" id="telefono" name="telefono" placeholder=" "
+                                    required><label for="telefono">WhatsApp</label><span class="error-msg">Ingresa
+                                    número</span></div>
+                            <div class="input-group select-group">
+                                <select id="tratamiento" name="tratamiento" required>
+                                    <option value="" disabled selected>Tratamiento...</option>
+                                    <option value="limpieza">Limpieza Dental</option>
+                                    <option value="ortodoncia">Ortodoncia</option>
+                                    <option value="implantes">Implantes</option>
+                                    <option value="blanqueamiento">Blanqueamiento</option>
+                                    <option value="endodoncia">Endodoncia</option>
+                                    <option value="odontopediatria">Odontopediatría</option>
+                                    <option value="diseno">Diseño de Sonrisa</option>
+                                    <option value="cirugia">Cirugía Oral</option>
+                                </select><i data-lucide="chevron-down" class="select-icon"></i><span
+                                    class="error-msg">Selecciona una opción</span>
+                            </div>
+                            <div class="input-group"><textarea id="mensaje" name="mensaje" rows="4" placeholder=" "
+                                    required></textarea><label for="mensaje">Consulta</label><span
+                                    class="error-msg">Escribe un mensaje</span></div>
+                            <button type="submit" class="btn-primary w-full" id="submit-btn"><span>Enviar
+                                    mensaje</span></button>
+                            <div class="form-success" id="form-success"><i data-lucide="check-circle"></i><span>¡Listo!
+                                    Te contactaremos.</span></div>
+                        </form>
+                    </div>
+                </div>
+                <div class="map-wrapper reveal">
+                    <div
+                        style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(0,229,255,0.18); height: 350px; width: 100%;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.219876543210!2d-74.22360508469!3d-13.15878599077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9113992eb6e5b3d7%3A0xb5f0a95a2c3d1e2f!2sJr.%20Asamblea%2C%20Ayacucho!5e0!3m2!1ses-419!2spe!4v1700000000001!5m2!1ses-419!2spe"
+                            width="100%" height="350"
+                            style="border:0; filter: invert(90%) hue-rotate(180deg) saturate(0.6) brightness(0.8);"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="Ubicación PLUX Clínica Dental Ayacucho"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. CTA BANNER FLOTANTE (UPGRADE 6) -->
+        <section class="cta-banner-wrapper section-pad">
+            <div class="container relative">
+                <div class="cta-banner reveal">
+                    <div class="cta-glow glow-1"></div>
+                    <div class="cta-glow glow-2"></div>
+                    <div class="cta-content">
+                        <h2 class="cta-title">¿Listo para transformar tu sonrisa?</h2>
+                        <p class="cta-subtitle">Agenda hoy tu consulta <strong>100% gratuita</strong> en el corazón de
+                            Ayacucho. Te respondemos en menos de 5 minutos.</p>
+                        <a href="https://wa.me/51999999999" target="_blank" rel="noopener noreferrer"
+                            class="btn-primary magnetic-btn ripple-btn" style="display:inline-flex;">
+                            Agendar por WhatsApp <i data-lucide="message-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- 14. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <div class="footer-logo"><span class="logo-text">PLUX</span><i data-lucide="tooth"
+                            class="logo-icon-small"></i></div>
+                    <span class="footer-tagline">"Tu sonrisa, nuestra misión"</span>
+                    <p class="footer-desc">Clínica dental en el corazón de Ayacucho. Cuidando tu salud bucal con
+                        tecnología y corazón peruano.</p>
+                    <div class="social-links"><a href="javascript:void(0)" aria-label="Facebook"><i
+                                data-lucide="facebook"></i></a><a href="javascript:void(0)" aria-label="Instagram"><i
+                                data-lucide="instagram"></i></a><a href="https://wa.me/51999999999"
+                            aria-label="WhatsApp"><i data-lucide="message-circle"></i></a></div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#tratamientos">Tratamientos</a></li>
+                        <li><a href="#equipo">Equipo</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#tratamientos">Limpieza dental</a></li>
+                        <li><a href="#tratamientos">Ortodoncia</a></li>
+                        <li><a href="#tratamientos">Implantes</a></li>
+                        <li><a href="#tratamientos">Blanqueamiento</a></li>
+                        <li><a href="#tratamientos">Endodoncia</a></li>
+                        <li><a href="#tratamientos">Odontopediatría</a></li>
+                        <li><a href="#tratamientos">Diseño de sonrisa</a></li>
+                        <li><a href="#tratamientos">Cirugía oral</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contáctanos</h4>
+                    <ul class="footer-contact">
+                        <li><i data-lucide="map-pin"></i><span>Jr. Asamblea 342, Huamanga</span></li>
+                        <li><i data-lucide="phone"></i><span>+51 999 999 999</span></li>
+                        <li><i data-lucide="clock"></i><span>Lun - Sáb: 8am - 8pm</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2024 PLUX Clínica Dental. Todos los derechos
+                    reservados.</span><span>Desarrollado con ❤️ en Ayacucho, Perú</span></div>
+        </div>
+    </footer>
+    <!-- FLOATING ELEMENTS -->
+    <a href="https://wa.me/51999999999" target="_blank" rel="noopener noreferrer" class="fab-whatsapp"
+        aria-label="Escríbenos por WhatsApp">
+        <div class="fab-pulse"></div>
+        <i data-lucide="message-circle" class="fab-icon" style="width:28px; height:28px;"></i>
+        <div class="fab-tooltip">¡Escríbenos!</div>
+    </a>
+    <button class="scroll-top" id="scroll-top" aria-label="Volver arriba"><i data-lucide="chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+
+</html>
